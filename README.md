@@ -41,7 +41,3 @@ Cria automaticamente um **ponto de restauração** antes das alterações.
 
 ### ✔ 5. Executar tudo
 Realiza todo o processo com um único comando.
-
----
-
-## 📂 Estrutura do Projeto
